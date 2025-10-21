@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ddtag\\source\\repos\\RottingOranges\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AEE71575-A3FB-4565-A284-98E779D4AB48}|RottingOranges\\RottingOranges.vcxproj|C:\\Users\\ddtag\\source\\repos\\RottingOranges\\RottingOranges\\RottingOranges.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AEE71575-A3FB-4565-A284-98E779D4AB48}|RottingOranges\\RottingOranges.vcxproj|solutionrelative:RottingOranges\\RottingOranges.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RottingOranges.cpp",
+              "DocumentMoniker": "C:\\Users\\ddtag\\source\\repos\\RottingOranges\\RottingOranges\\RottingOranges.cpp",
+              "RelativeDocumentMoniker": "RottingOranges\\RottingOranges.cpp",
+              "ToolTip": "C:\\Users\\ddtag\\source\\repos\\RottingOranges\\RottingOranges\\RottingOranges.cpp",
+              "RelativeToolTip": "RottingOranges\\RottingOranges.cpp",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-21T13:58:14.813Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

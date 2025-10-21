@@ -1,0 +1,5 @@
+﻿  RottingOranges.cpp
+C:\Users\ddtag\source\repos\RottingOranges\RottingOranges\RottingOranges.cpp(7,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\ddtag\source\repos\RottingOranges\RottingOranges\RottingOranges.cpp(8,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\ddtag\source\repos\RottingOranges\RottingOranges\RottingOranges.cpp(31,18): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  RottingOranges.vcxproj -> C:\Users\ddtag\source\repos\RottingOranges\x64\Debug\RottingOranges.exe
